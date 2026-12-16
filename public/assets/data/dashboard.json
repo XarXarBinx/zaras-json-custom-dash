@@ -1,0 +1,24 @@
+{
+  "stats": [
+    { "label": "Today's Money", "value": "$53,000", "change": "+55%", "trend": "up", "headline": "Trending up today", "note": "Compared to yesterday" },
+    { "label": "Today's Users", "value": "2,300", "change": "+5%", "trend": "up", "headline": "Steady growth", "note": "Active visitors today" },
+    { "label": "New Clients", "value": "+3,052", "change": "-14%", "trend": "down", "headline": "Down this period", "note": "Acquisition needs attention" },
+    { "label": "Total Sales", "value": "$173,000", "change": "+8%", "trend": "up", "headline": "Trending up this month", "note": "Meets sales projections" }
+  ],
+  "courses": [
+    { "code": "INM320", "name": "Web Development II", "image": "prof-inm320.png", "done": 6, "total": 6 },
+    { "code": "INM330", "name": "Introduction to 3D", "image": "prof-inm330.jpg", "done": 4, "total": 4 },
+    { "code": "INM310", "name": "Business III", "image": "prof-inm310.jpg", "done": 4, "total": 4 },
+    { "code": "INM340", "name": "Content Creation", "image": "prof-inm340.jpg", "done": 4, "total": 4 },
+    { "code": "INM302", "name": "VFX & Motion Graphics", "image": "prof-inm302.png", "done": 3, "total": 4 },
+    { "code": "INM300", "name": "User Experience Design", "image": "prof-inm300.jpg", "done": 3, "total": 4 }
+  ],
+  "reportCard": [
+    { "icon": "bi-stars", "standing": "Thriving (I hope)", "course": "INM320 Web Development II" },
+    { "icon": "bi-emoji-sunglasses", "standing": "Third dimension unlocked", "course": "INM330 Introduction to 3D" },
+    { "icon": "bi-emoji-smile", "standing": "We moving", "course": "INM310 Business III" },
+    { "icon": "bi-emoji-wink", "standing": "Rocky start, but we back", "course": "INM340 Content Creation" },
+    { "icon": "bi-emoji-heart-eyes", "standing": "No clue what I'm doing, lowkey obsessed", "course": "INM302 VFX & Motion Graphics" },
+    { "icon": "bi-emoji-smile-upside-down", "standing": "Running on hope and a prayer", "course": "INM300 User Experience Design" }
+  ]
+}
